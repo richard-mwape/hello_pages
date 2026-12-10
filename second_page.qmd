@@ -3,12 +3,9 @@ title: "second_page"
 format: html
 ---
 
----
-title: "My first page"
-
----
-
 ## Quarto
+
+This is a different plot
 
 ```{r}
 library(reactable)
