@@ -1,0 +1,25 @@
+---
+title: "second_page"
+format: html
+---
+
+---
+title: "My first page"
+
+---
+
+## Quarto
+
+```{r}
+library(reactable)
+```
+
+
+```{r}
+reactable(iris)
+```
+
+```{r}
+plot(iris)
+```
+
